@@ -1,0 +1,244 @@
+{
+  "pathwayId": "pathway-community-garden-001",
+  "name": "Community Garden Project",
+  "description": "A transformative, cross-disciplinary learning experience where students plan, design, and advocate for a community garden while developing skills in math, science, ELA, and social studies. This pathway emphasizes authentic problem-solving, cultural relevance, and student agency.",
+  "gradeLevels": [6, 8],
+  "subjectIntegration": ["math", "science", "ela", "social-studies"],
+  "prerequisiteSkills": [
+    "basic-measurement",
+    "elementary-plant-biology",
+    "paragraph-writing"
+  ],
+  "learningObjectives": [
+    {
+      "id": "obj-001",
+      "subject": "math",
+      "description": "Apply area and perimeter calculations to real-world garden design",
+      "standard": "CCSS.MATH.CONTENT.7.G.B.6",
+      "bloomLevel": "apply"
+    },
+    {
+      "id": "obj-002",
+      "subject": "science",
+      "description": "Analyze ecosystem relationships and plant needs",
+      "standard": "MS-LS2-1",
+      "bloomLevel": "analyze"
+    },
+    {
+      "id": "obj-003",
+      "subject": "ela",
+      "description": "Create persuasive writing to advocate for community needs",
+      "standard": "CCSS.ELA-LITERACY.W.7.1",
+      "bloomLevel": "create"
+    },
+    {
+      "id": "obj-004",
+      "subject": "social-studies",
+      "description": "Evaluate food justice and access in local communities",
+      "bloomLevel": "evaluate"
+    }
+  ],
+  "modules": [
+    {
+      "moduleId": "module-cg-001",
+      "title": "Community Research & Needs Assessment",
+      "description": "Students investigate their community's relationship with food, green spaces, and cultural food traditions. They conduct surveys, interviews, and research to identify authentic needs.",
+      "subjects": ["ela", "social-studies"],
+      "durationDays": 5,
+      "activities": [
+        {
+          "id": "activity-cg-001",
+          "title": "Community Needs Survey",
+          "type": "research",
+          "subject": "ela",
+          "description": "Design and conduct a survey to understand community food access, interests in gardening, and cultural food traditions.",
+          "instructions": "1. Create a 10-question survey using Google Forms\n2. Include questions about food access, gardening experience, and cultural food traditions\n3. Survey at least 10 community members (family, neighbors, local business owners)\n4. Analyze results using charts and identify 3 key findings\n5. Write a 2-page summary report",
+          "resources": [
+            {
+              "id": "res-cg-001",
+              "title": "Survey Design for Middle School",
+              "type": "article",
+              "url": "https://example.com/survey-design",
+              "description": "Step-by-step guide to creating effective surveys",
+              "culturalContextTags": ["all"],
+              "difficultyLevel": 2
+            }
+          ],
+          "deliverable": "Survey results and analysis report",
+          "culturallyRelevantPrompts": {
+            "urban": "Focus on food deserts and how a community garden could increase access to fresh produce in neighborhoods like yours. Interview local corner store owners about produce availability.",
+            "suburban": "Explore how community gardens can build connections between neighbors and preserve green space. Talk to your HOA or local parks department.",
+            "rural": "Connect with local farmers to understand sustainable agriculture. Investigate how a school garden could complement local farming traditions.",
+            "latinx": "Include questions about traditional crops (cilantro, tomatillos, chiles) and how the garden could grow ingredients for family recipes.",
+            "african-american": "Research the history of Black agrarian traditions and how gardens can be spaces of cultural preservation. Consider crops like collard greens, okra, and black-eyed peas.",
+            "asian": "Explore how community gardens can grow traditional vegetables used in your family's cuisine. Interview elders about agricultural practices from heritage countries."
+          },
+          "scaffoldingLevel": 2,
+          "pointsPossible": 100,
+          "estimatedMinutes": 180
+        },
+        {
+          "id": "activity-cg-002",
+          "title": "Food Justice Research",
+          "type": "research",
+          "subject": "social-studies",
+          "description": "Investigate food access, food deserts, and food justice movements in your city or region.",
+          "instructions": "1. Research what a 'food desert' means\n2. Use online mapping tools to identify food deserts in your area\n3. Research 3 organizations working on food justice in your community\n4. Create a 5-slide presentation on your findings\n5. Include personal connections to the issue",
+          "resources": [
+            {
+              "id": "res-cg-002",
+              "title": "Food Justice Explained",
+              "type": "video",
+              "url": "https://example.com/food-justice",
+              "description": "Introduction to food justice movements",
+              "culturalContextTags": ["urban", "suburban"],
+              "difficultyLevel": 2
+            }
+          ],
+          "deliverable": "Presentation on local food access",
+          "culturallyRelevantPrompts": {
+            "urban": "Map the distance between grocery stores in different neighborhoods. Why do some areas have more access than others?",
+            "latinx": "Research how community gardens support immigrant communities in maintaining food traditions.",
+            "african-american": "Investigate the legacy of redlining and its impact on food access in historically Black neighborhoods."
+          },
+          "scaffoldingLevel": 2,
+          "pointsPossible": 100,
+          "estimatedMinutes": 150
+        }
+      ],
+      "branchPoint": {
+        "condition": "student_choice",
+        "options": [
+          {
+            "path": "module-cg-002a",
+            "label": "Urban Garden Design",
+            "description": "Focus on space-efficient vertical gardens, container gardening, and rooftop gardens for city environments"
+          },
+          {
+            "path": "module-cg-002b",
+            "label": "School Garden Design",
+            "description": "Design a garden integrated into school grounds for educational purposes"
+          },
+          {
+            "path": "module-cg-002c",
+            "label": "Home/Neighborhood Garden",
+            "description": "Plan a garden for your yard or neighborhood common area"
+          }
+        ]
+      },
+      "sequenceOrder": 1
+    },
+    {
+      "moduleId": "module-cg-002a",
+      "title": "Urban Garden Design & Planning",
+      "description": "Students apply math skills to design a space-efficient urban garden, considering constraints like limited space, sunlight, and vertical growing.",
+      "subjects": ["math", "science"],
+      "durationDays": 7,
+      "activities": [
+        {
+          "id": "activity-cg-003",
+          "title": "Garden Space Calculations",
+          "type": "problem-solving",
+          "subject": "math",
+          "description": "Calculate area, perimeter, and optimal layouts for urban garden spaces using real measurements.",
+          "instructions": "1. Measure a potential garden space (balcony, rooftop, or vacant lot)\n2. Draw to scale on graph paper (1 square = 1 square foot)\n3. Calculate total area available\n4. Plan garden beds with paths (beds: 4ft x 8ft recommended)\n5. Calculate how many beds fit and total planting area\n6. Create a budget for materials (lumber, soil, seeds)",
+          "resources": [
+            {
+              "id": "res-cg-003",
+              "title": "Garden Math Workbook",
+              "type": "worksheet",
+              "url": "https://example.com/garden-math",
+              "description": "Practice problems for area, perimeter, and garden planning",
+              "culturalContextTags": ["all"],
+              "difficultyLevel": 2
+            }
+          ],
+          "deliverable": "Scaled garden design with calculations",
+          "culturallyRelevantPrompts": {
+            "urban": "Design a vertical garden for a small balcony or fire escape. How can you maximize growing space in just 20 square feet?",
+            "latinx": "Calculate space needed for traditional plants: cilantro (1 sq ft), tomatoes (4 sq ft), chiles (2 sq ft). How many of each can you fit?"
+          },
+          "scaffoldingLevel": 2,
+          "pointsPossible": 100,
+          "estimatedMinutes": 200
+        },
+        {
+          "id": "activity-cg-004",
+          "title": "Plant Selection & Ecosystem Design",
+          "type": "project",
+          "subject": "science",
+          "description": "Research plants suited for urban environments and design a balanced ecosystem.",
+          "instructions": "1. Research 10 plants that grow well in containers\n2. Check sunlight requirements (full sun, partial shade, shade)\n3. Identify companion plants (plants that grow well together)\n4. Create a planting plan that includes vegetables, herbs, and flowers\n5. Explain the ecosystem relationships (pollinators, pest control, soil health)",
+          "resources": [],
+          "deliverable": "Planting plan with ecosystem explanation",
+          "culturallyRelevantPrompts": {
+            "latinx": "Include traditional ingredients: cilantro, epazote, tomatillos, various chiles. Research which grow best in your climate.",
+            "african-american": "Research heritage crops from the African diaspora: okra, black-eyed peas, collard greens, sweet potatoes.",
+            "asian": "Select vegetables common in Asian cuisines: bok choy, lemongrass, Thai basil, bitter melon, daikon radish."
+          },
+          "scaffoldingLevel": 2,
+          "pointsPossible": 100,
+          "estimatedMinutes": 180
+        }
+      ],
+      "unlockCriteria": {
+        "type": "completion"
+      },
+      "sequenceOrder": 2
+    },
+    {
+      "moduleId": "module-cg-003",
+      "title": "Advocacy & Proposal",
+      "description": "Students create persuasive presentations and written proposals to advocate for their garden project to stakeholders (school admin, city council, property owners).",
+      "subjects": ["ela", "social-studies"],
+      "durationDays": 5,
+      "activities": [
+        {
+          "id": "activity-cg-005",
+          "title": "Persuasive Proposal Writing",
+          "type": "writing",
+          "subject": "ela",
+          "description": "Write a formal proposal to decision-makers explaining why the community garden should be approved and funded.",
+          "instructions": "Your proposal should include:\n1. Executive Summary (1 paragraph)\n2. Problem Statement (explain the need)\n3. Proposed Solution (your garden plan)\n4. Benefits to Community\n5. Budget and Resources Needed\n6. Implementation Timeline\n7. Conclusion with Call to Action\n\nLength: 3-4 pages, double-spaced",
+          "resources": [],
+          "deliverable": "Formal written proposal",
+          "culturallyRelevantPrompts": {
+            "urban": "Emphasize how the garden addresses food deserts and creates green space in underserved neighborhoods.",
+            "latinx": "Highlight how the garden preserves cultural food traditions and provides bilingual nutrition education.",
+            "african-american": "Connect the garden to community wealth-building and reclaiming agricultural heritage."
+          },
+          "scaffoldingLevel": 2,
+          "pointsPossible": 150,
+          "estimatedMinutes": 240
+        },
+        {
+          "id": "activity-cg-006",
+          "title": "Community Presentation",
+          "type": "presentation",
+          "subject": "ela",
+          "description": "Create and deliver a 10-minute presentation pitching your garden project to stakeholders.",
+          "instructions": "1. Create a slide deck (10-15 slides)\n2. Include data from your research\n3. Show your garden design visuals\n4. Present your budget\n5. Practice with peer feedback\n6. Present to class (or actual stakeholders if possible!)\n7. Answer questions from audience",
+          "resources": [],
+          "deliverable": "Presentation slides and delivery",
+          "culturallyRelevantPrompts": {
+            "all": "Include testimonials from community members you surveyed. Use photos from your neighborhood to make it personal and real."
+          },
+          "scaffoldingLevel": 2,
+          "pointsPossible": 150,
+          "estimatedMinutes": 200
+        }
+      ],
+      "unlockCriteria": {
+        "type": "score",
+        "value": 70
+      },
+      "sequenceOrder": 3
+    }
+  ],
+  "estimatedDurationWeeks": 4,
+  "culturalContextTags": ["urban", "suburban", "rural", "latinx", "african-american", "asian", "all"],
+  "difficultyLevel": 3,
+  "createdBy": "system",
+  "createdAt": "2024-10-29T00:00:00.000Z",
+  "updatedAt": "2024-10-29T00:00:00.000Z"
+}
